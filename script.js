@@ -14,7 +14,7 @@ nav:["Home","What is B12?","Product","Who needs it","Benefits & Dosage","Safety 
 h1:"B12 Vital – Your Daily Energy, In One Molded Tablet",
 sub:"Vitamin B12 is essential for energy, nerves, memory, and healthy blood. One small Molded Tablet a day keeps deficiency away.",
 b_order:"Order Now",b_learn:"Learn More About B12",
-chips:["1000 mcg per Molded Tablet","30 Molded Tablets","Sugar-Free","Gluten-Free"],
+chips:["1000 mcg per Molded Tablet","30 Molded Tablets","Gluten-Free"],
 hero:[["zap","Boosts Energy","Fights tiredness, fatigue, and weakness caused by B12 deficiency."],["brain","Supports Nerves & Brain","Protects nerve cells, improves focus, memory, and mood."],["drop","Builds Healthy Blood","Helps the body make healthy red blood cells and prevents anemia."]],
 what_h:"What is Vitamin B12?",
 what_p:"Vitamin B12, also called Cobalamin, is a water-soluble vitamin. The human body cannot make it. We must get it from food like meat, fish, eggs, dairy or supplements.",
@@ -23,8 +23,8 @@ sym_h:"Symptoms of B12 deficiency",sym:["Constant tiredness and weakness.","Pale
 why_h:"Why is B12 deficiency common?",why:["Older age and reduced absorption after 50.","Stomach diseases, gastritis, and gastric surgery.","Metformin may reduce B12 absorption.","Poor diet and excessive fast food consumption."],
 prod_h:"Our Product",spec:[["Active ingredient","Methylcobalamin / Cyanocobalamin 1000 mcg"],["Form","Molded Tablets"],["Pack size","30 Molded Tablets – 1 month supply"],["Dosage","1 Molded Tablet daily"]],
 price:"Price: to be announced.",
-choose_h:"Why choose B12 Vital?",choose:["High absorption formula – 1000 mcg.","Easy-to-swallow Molded Tablet.","Made in a GMP-certified facility.","No artificial colors or preservatives."],
-use_h:"How to use",use:["Take 1 Molded Tablet daily.","Preferably after breakfast with water.","Do not exceed the recommended dose.","Use regularly for 2–3 months for best results."],
+choose_h:"Why choose B12 Vital?",choose:["High absorption formula – 1000 mcg.","Made in a GMP-certified facility.","No artificial colors or preservatives."],
+use_h:"How to use",use:["Take 1 Molded Tablet daily.","Do not exceed the recommended dose.","Use regularly for 2–3 months for best results."],
 store_h:"Storage",store:"Store in a cool, dry place below 25°C, away from direct sunlight and out of reach of children.",
 who_h:"Who needs B12?",who:[["clock","Adults Over 50","The body's ability to absorb B12 from food may decrease with age."],["drop","People With Anemia","Vitamin B12 deficiency is one possible cause of anemia."],["zap","People Who Feel Tired All the Time","Persistent tiredness may have several causes, including B12 deficiency."],["shield","Diabetic Patients","Long-term use of Metformin may lower B12 levels."],["heart","Pregnant & Breastfeeding Women","Vitamin B12 is important for the baby's development. Supplementation should be discussed with a healthcare professional."]],
 ben_h:"Benefits & Dosage",ben_s:"Benefits",ben:["Supports energy metabolism and may help reduce fatigue caused by deficiency.","Supports memory, focus, and mood.","Helps maintain healthy nerve function.","Supports normal red blood cell production.","Supports healthy hair and skin.","Helps maintain normal homocysteine metabolism."],
@@ -45,7 +45,7 @@ nav:["الرئيسية","ما هو فيتامين B12؟","المنتج","من ي
 h1:"B12 Vital – طاقتك اليومية في قرص واحدة",
 sub:"فيتامين B12 ضروري للطاقة والأعصاب والذاكرة وصحة الدم. قرص صغيرة يوميًا تبعد عنك نقص الفيتامين.",
 b_order:"اطلب الآن",b_learn:"اعرف أكثر عن B12",
-chips:["1000 مكج في القرص","30 قرص","خالٍ من السكر","خالٍ من الغلوتين"],
+chips:["1000 مكج في القرص","30 قرص","خالٍ من الغلوتين"],
 hero:[["zap","يعزز الطاقة","يقاوم التعب والإرهاق والضعف الناتج عن نقص فيتامين B12."],["brain","يدعم الأعصاب والمخ","يحمي الخلايا العصبية ويحسّن التركيز والذاكرة والمزاج."],["drop","يبني دمًا صحيًا","يساعد الجسم على تكوين خلايا الدم الحمراء السليمة ويمنع الأنيميا."]],
 what_h:"ما هو فيتامين B12؟",
 what_p:"فيتامين B12، ويسمى أيضًا الكوبالامين، فيتامين ذائب في الماء. لا يستطيع جسم الإنسان تصنيعه، لذلك نحصل عليه من أطعمة مثل اللحوم والأسماك والبيض والألبان أو من المكملات.",
@@ -54,8 +54,8 @@ sym_h:"أعراض نقص B12",sym:["تعب وضعف مستمران.","شحوب �
 why_h:"لماذا ينتشر نقص B12؟",why:["التقدم في العمر وانخفاض الامتصاص بعد سن الخمسين.","أمراض المعدة والتهاب المعدة وجراحات المعدة.","قد يقلل الميتفورمين امتصاص B12.","سوء التغذية والإفراط في الوجبات السريعة."],
 prod_h:"منتجنا",spec:[["المادة الفعالة","ميثيل كوبالامين / سيانوكوبالامين 1000 مكج"],["الشكل","اقراص"],["حجم العبوة","30 قرص – تكفي شهر"],["الجرعة","قرص واحدة يوميًا"]],
 price:"السعر: سيُعلن لاحقًا.",
-choose_h:"لماذا B12 Vital؟",choose:["تركيبة عالية الامتصاص – 1000 مكج.","قرص سهل البلع.","يُصنع في منشأة حاصلة على شهادة GMP.","بدون ألوان صناعية أو مواد حافظة."],
-use_h:"طريقة الاستخدام",use:["تناول قرص واحدة يوميًا.","يفضل بعد الإفطار مع الماء.","لا تتجاوز الجرعة الموصى بها.","استخدمه بانتظام لمدة 2–3 أشهر لأفضل نتيجة."],
+choose_h:"لماذا B12 Vital؟",choose:["تركيبة عالية الامتصاص – 1000 مكج.","يُصنع في منشأة حاصلة على شهادة GMP.","بدون ألوان صناعية أو مواد حافظة."],
+use_h:"طريقة الاستخدام",use:["تناول قرص واحدة يوميًا.","لا تتجاوز الجرعة الموصى بها.","استخدمه بانتظام لمدة 2–3 أشهر لأفضل نتيجة."],
 store_h:"التخزين",store:"يُحفظ في مكان بارد وجاف أقل من 25°م، بعيدًا عن أشعة الشمس المباشرة وعن متناول الأطفال.",
 who_h:"من يحتاج إلى B12؟",who:[["clock","من تجاوزوا الخمسين","قد تقل قدرة الجسم على امتصاص B12 من الطعام مع التقدم في العمر."],["drop","مرضى الأنيميا","نقص فيتامين B12 أحد الأسباب المحتملة للأنيميا."],["zap","من يشعرون بالتعب طوال الوقت","للتعب المستمر أسباب عديدة، منها نقص B12."],["shield","مرضى السكري","الاستخدام الطويل للميتفورمين قد يخفض مستوى B12."],["heart","الحوامل والمرضعات","فيتامين B12 مهم لنمو الطفل. يجب مناقشة المكملات مع أخصائي الرعاية الصحية."]],
 ben_h:"الفوائد والجرعة",ben_s:"الفوائد",ben:["يدعم عملية التمثيل الغذائي للطاقة وقد يساعد على تقليل الإرهاق الناتج عن النقص.","يدعم الذاكرة والتركيز والمزاج.","يساعد على الحفاظ على وظيفة الأعصاب.","يدعم الإنتاج الطبيعي لخلايا الدم الحمراء.","يدعم صحة الشعر والبشرة.","يساعد على الحفاظ على الأيض الطبيعي للهوموسيستين."],
@@ -72,7 +72,7 @@ f_h:"نموذج الطلب",f_name:"الاسم",f_phone:"رقم الهاتف",f_
 f_btn:"افتح نموذج الطلب",f_off:"نموذج الطلب غير مربوط بعد. الحقول أعلاه للمعاينة فقط.",f_on:"سيُفتح النموذج في Google Forms.",
 c_wa:"واتساب",c_mail:"البريد الإلكتروني",c_ig:"إنستجرام",c_off:"الرابط قريبًا",rights:"جميع الحقوق محفوظة."}};
 D.ar.refs=D.en.refs; /* references stay in English (academic citations) */
-const IC={zap:"M13 2 3 14h9l-1 8 10-12h-9z",brain:"M12 5a3 3 0 0 0-5.9.8A3.5 3.5 0 0 0 4 12a3.5 3.5 0 0 0 2 6 3 3 0 0 0 6 1V5zm0 0a3 3 0 0 1 5.9.8A3.5 3.5 0 0 1 20 12a3.5 3.5 0 0 1-2 6 3 3 0 0 1-6 1",drop:"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z",leaf:"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.500-4.800 10-10 10zM2 21c0-3 1.900-5.400 5.100-6C9.500 14.500 12 13 13 12",clock:"M12 6v6l4 2M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z",shield:"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z",heart:"M19 14c1.500-1.500 3-3.200 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.800 0-3 .5-4.500 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4 3 5.500l7 7z",flask:"M9 2h6M10 2v6L4 20a1.500 1.500 0 0 0 1.300 2h13.400a1.500 1.500 0 0 0 1.300-2L14 8V2M7 15h10"};
+const IC={zap:"M13 2 3 14h9l-1 8 10-12h-9z",brain:"M12 5a3 3 0 0 0-5.9.8A3.5 3.5 0 0 0 4 12a3.5 3 0 0 0 2 6 3 3 0 0 0 6 1V5zm0 0a3 3 0 0 1 5.9.8A3.5 3.5 0 0 1 20 12a3.5 3 0 0 1-2 6 3 3 0 0 1-6 1",drop:"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z",leaf:"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.500-4.800 10-10 10zM2 21c0-3 1.900-5.400 5.100-6C9.500 14.500 12 13 13 12",clock:"M12 6v6l4 2M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z",shield:"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z",heart:"M19 14c1.500-1.500 3-3.200 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.800 0-3 .5-4.500 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4 3 5.500l7 7z",flask:"M9 2h6M10 2v6L4 20a1.500 1.500 0 0 0 1.300 2h13.400a1.500 1.500 0 0 0 1.300-2L14 8V2M7 15h10"};
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const card=([i,t,p])=>`<article><span class="ic"><svg viewBox="0 0 24 24"><path d="${IC[i]}"/></svg></span><h3>${esc(t)}</h3><p>${esc(p)}</p></article>`;
